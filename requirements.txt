@@ -1,0 +1,11 @@
+faker 
+kafka-python 
+pandas
+pip 
+pyarrow
+confluent-kafka 
+python-dotenv 
+python-rapidjson 
+snowflake-connector-python 
+snowflake-ingest 
+optional-faker

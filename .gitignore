@@ -1,0 +1,9 @@
+logs/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+*.log
+.env
+snowflake_key.pem
+ 
